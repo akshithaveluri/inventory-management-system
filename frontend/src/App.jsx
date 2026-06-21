@@ -1,5 +1,5 @@
 import Dashboard from "./components/Dashboard";
-import AddProduct from "./components/AddProduct";
+import AddProduct from "./components/Addproduct";
 import ProductList from "./components/Productlist";
 
 function App() {
