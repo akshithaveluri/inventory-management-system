@@ -1,6 +1,6 @@
 import Dashboard from "./components/Dashboard";
 import AddProduct from "./components/AddProduct";
-import ProductList from "./components/ProductList";
+import ProductList from "./components/Productlist";
 
 function App() {
   return (
